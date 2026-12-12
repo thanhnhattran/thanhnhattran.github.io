@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bokko: Pose Camera — Privacy Policy</title>
+<style>
+  :root { --ink:#1b1a19; --dim:#6b6660; --line:#e2ded7; --bg:#faf8f5; --accent:#9b1c1c; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:48px 20px 96px; background:var(--bg); color:var(--ink);
+         font:17px/1.65 Georgia, 'Times New Roman', serif; }
+  main { max-width: 680px; margin:0 auto; }
+  h1 { font-size:31px; margin:0 0 4px; letter-spacing:-0.01em; }
+  h2 { font-size:20px; margin:38px 0 10px; }
+  .sub { color:var(--dim); margin:0 0 6px; }
+  .updated { color:var(--dim); font-size:15px; margin:0 0 34px; }
+  p, li { margin:0 0 12px; }
+  ul { padding-left:22px; }
+  a { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--line); margin:48px 0 28px; }
+  footer { color:var(--dim); font-size:15px; }
+  strong { font-weight:700; }
+</style>
+</head>
+<body>
+<main>
+  <section lang="en">
+  <h1>Bokko: Pose Camera — Privacy Policy</h1>
+  <p class="sub">Solutio Lab · <a href="#vi">Tiếng Việt</a></p>
+  <p class="updated">Effective: 12 December 2026</p>
+
+  <p>This policy covers Bokko: Pose Camera on Android. Bokko has no account and no sign-in.</p>
+
+  <h2>The short version</h2>
+  <ul>
+    <li>The camera picture is analysed on your phone. It is not stored and not sent anywhere.</li>
+    <li>Your photos stay on your phone unless you save or share them yourself.</li>
+    <li>A photo you pick to check, or to turn into a pose, is processed on your phone. We never receive it.</li>
+    <li>The app sends anonymous usage counts only after you agree, and you can change your mind in Settings. The counts never contain photos, faces or places.</li>
+    <li>Google's on-device ML Kit sends Google technical diagnostics about how it runs (no photos). The app cannot switch this off.</li>
+    <li>Purchases go through Google Play and RevenueCat.</li>
+    <li>No ads, no tracking across other apps, nothing is sold.</li>
+  </ul>
+
+  <h2>What stays on your phone</h2>
+  <p><strong>Camera.</strong> The app reads the live camera picture to find where your body (and,
+  for selfies, your face) is, so it can guide your pose. This happens on your phone using Google
+  ML Kit. The picture is not stored and not sent. ML Kit's own terms say the processing "fully
+  happens on-device" and that ML Kit "does not send that data and the resultant outputs to Google
+  servers." For selfies the app reads the angle of your head, the position of your eyes and whether
+  they are open. It does not recognise or identify anyone.</p>
+  <p><strong>Photos you take.</strong> A photo you take is kept in the app's own storage on your
+  phone and is added to your gallery only when you save it. Saving uses Android's "add to gallery"
+  access; the app cannot browse the rest of your gallery.</p>
+  <p><strong>Photos you choose.</strong> When you choose a photo to check, or to make into a pose of
+  your own, Android's photo picker hands the app only that one photo. The app works on a copy inside
+  its own private storage. For a pose of your own the app keeps that copy, with the outline it found,
+  until you delete the pose. You can also paste an image from the clipboard: the app reads the
+  clipboard only at the moment you tap the paste button.</p>
+  <p><strong>What the app remembers.</strong> Your settings, favourite poses, the poses you made and
+  the number of photos you saved are stored on your phone. These things are not part of Android's
+  cloud backup: if you uninstall the app or set up a new phone from a backup, your favourites and the
+  poses you made do not come back.</p>
+  <p><strong>Sharing.</strong> When you share a photo or a set of photos, Android's share sheet opens
+  and you choose where it goes. We do not see it.</p>
+  <p><strong>Permissions.</strong> The only permission the app asks for is the camera. It does not
+  ask for your location, microphone, contacts, notifications, or access to your photo library. On
+  Android 10 and older, saving a photo may ask for Android's storage-write permission.</p>
+  <p><strong>Voice.</strong> Spoken tips are produced by your phone's own text-to-speech engine. The
+  app sends no text to any server for this.</p>
+
+  <h2>Anonymous usage counts (only if you agree)</h2>
+  <p>Usage counts are off until you agree. You agree by turning on "Share anonymous usage counts" in
+  Settings. Until then the app does not contact PostHog at all, and nothing about your choice is
+  sent.</p>
+  <p><strong>What the counts say.</strong> Short codes and numbers about what happens in the app, for
+  example: the app was opened for the first time; the camera permission was allowed or denied; which
+  place type and which library pose you chose (poses you make yourself are counted without any name);
+  a photo was taken and how (automatic, by hand, timer) and how closely you matched the pose in steps
+  of one tenth; how many photos you saved; a set of photos was made or shared; a photo check finished
+  and how many notes it had, with the kind of each note; the purchase screen was shown, which product
+  was tapped, bought, cancelled or failed, and a restore was tried. When the store or the purchase
+  service answers with an error (for example the plans could not be loaded, a payment was declined,
+  or a restore failed), the count also carries that error's code, its short name, and the short
+  technical message the store sent, cut to 160 characters, with email-like text removed. That message
+  comes from Google Play or RevenueCat and is not about you.</p>
+  <p><strong>What they never contain.</strong> Photos, faces, pose coordinates, file names, names you
+  give your poses, text you type, or your location.</p>
+  <p><strong>What comes with every count automatically</strong> (added by the PostHog software): a
+  random code made when you agree, the app's package name, version and build, your phone's maker and
+  model, the Android version, whether the app runs in an emulator, your language and time-zone
+  setting, your screen size, the software name and version, a code for the current session, and which
+  remote test settings apply to you. Your IP address reaches PostHog with each request, and PostHog
+  uses it to work out your country.</p>
+  <p><strong>What the app asks PostHog for.</strong> While you agree, the app also asks PostHog for
+  remote settings (for example how the purchase screen behaves), and sends the same random code to do
+  so.</p>
+  <p><strong>Who and where.</strong> PostHog Inc. processes the counts for us on servers in
+  Frankfurt, Germany (eu.i.posthog.com). PostHog Inc. is a US company; its staff may access the data
+  from outside the EU, for example to handle a support request. We ask PostHog not to build personal
+  profiles, and we do not use session recordings, automatic screen or touch capture, or crash
+  capture. We do not sell the counts, use them for advertising, or combine them with other data.</p>
+  <p><strong>The random code.</strong> It is not your name, email, advertising ID or phone number. We
+  cannot tell who you are from it. Settings shows it as "Your anonymous code" so you can quote it in a
+  request; the row appears only once the app holds a code, which is after you have agreed. The app
+  keeps a copy of the code so you can still find it after you switch the counts off. The app never
+  adds the code to a support email by itself.</p>
+  <p><strong>Change your mind.</strong> Turn off "Share anonymous usage counts" in Settings. From then
+  on nothing more is sent: counts recorded before you turned it off may still be sent once, and
+  nothing recorded after. Counts already sent stay at PostHog for 12 months unless you ask us to
+  delete them (see "Your choices and rights").</p>
+
+  <h2>Purchases</h2>
+  <p>Payment is handled by Google Play. We never see your card or payment details. To unlock what you
+  bought and to keep it after you reinstall, the app uses RevenueCat, which processes the purchase
+  data for us. RevenueCat receives a random app user ID, your purchase and subscription history
+  (product, dates, status), your store, your app and Android versions, the version of its software,
+  the country it works out from your IP address, and the first and last times it saw the app. Its
+  servers are in the United States. This is needed for a purchase to work, so it does not depend on
+  the usage-counts switch. It is not used for advertising. See
+  <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</p>
+
+  <h2>Google ML Kit and Google Play services</h2>
+  <p>The pose and face models are built into the app. The place guess and the person outline use
+  models that Google Play services download the first time they are needed, which needs an internet
+  connection once. Your photo is not part of that download.</p>
+  <p>ML Kit also sends Google technical information: the maker, model and Android version of your
+  phone, the app's package name and version, identifiers made for each installation, timings and
+  error codes. Google says this is "used for diagnostics and usage analytics", is encrypted in
+  transit, and is not transferred to third parties. This reporting is part of ML Kit itself; the app
+  has no switch for it, so it is not controlled by the usage-counts choice. See
+  <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+
+  <h2>Your choices and rights</h2>
+  <ul>
+    <li><strong>Withdraw consent</strong> for usage counts at any time in Settings.</li>
+    <li><strong>Ask us to delete</strong> counts we hold: write to
+    <a href="mailto:nhat@nhattranbuilds.com">nhat@nhattranbuilds.com</a> with your anonymous code.
+    Because the code is random and we do not know who you are, we can only find your counts through
+    that code. You find it in Settings, in the row "Your anonymous code", and tapping the row copies
+    it.</li>
+    <li><strong>Ask us to delete purchase records:</strong> write to the same address and tell us how
+    to find your purchase. We can delete a customer in RevenueCat, which removes its data for that
+    customer.</li>
+    <li><strong>New random code:</strong> clear the app's data in Android's app settings, and the app
+    starts with a new code the next time you agree. Uninstalling the app removes the code together
+    with everything else the app stored. The app does not take part in Android's cloud backup, so none
+    of it is copied to Google Drive. If you move to a new phone with a direct phone-to-phone copy,
+    some phones also carry the app's data, including the code and your answer, over to the new
+    phone.</li>
+    <li>Depending on where you live (for example the EU, the UK or Vietnam) you may also have rights to
+    access, correct or delete your data and to complain to your data-protection authority. Write to
+    the address above.</li>
+  </ul>
+
+  <h2>Legal basis and transfers</h2>
+  <p>Usage counts are collected on the basis of your consent, which you can withdraw. Purchase
+  processing is needed to provide what you bought. RevenueCat stores data in the United States.
+  PostHog stores the counts in Frankfurt, Germany, but PostHog Inc. is a US company and its staff may
+  access the data from outside the EU.</p>
+
+  <h2>How long we keep data</h2>
+  <p>Usage counts: 12 months at PostHog; PostHog removes expired counts in batches, so removal can lag
+  a little. Emails sent to our support address: up to 24 months; an email asking us to delete counts
+  is deleted 30 days after we have done it. Purchase records: until we delete the customer in
+  RevenueCat at your request, or for as long as RevenueCat's terms require. Data on your phone: until
+  you delete it, clear the app's data or uninstall.</p>
+
+  <h2>Children</h2>
+  <p>The app is not meant for anyone under 16. We do not knowingly collect data from them.</p>
+
+  <h2>Security</h2>
+  <p>Counts, purchase data and ML Kit reports travel over encrypted connections (HTTPS).</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes in a way that matters, we update the date above and tell you in the app.
+  If we ever start collecting something new, we ask you again.</p>
+
+  <h2>Contact</h2>
+  <p>Solutio Lab · <a href="mailto:nhat@nhattranbuilds.com">nhat@nhattranbuilds.com</a></p>
+  </section>
+
+  <hr>
+
+  <section lang="vi" id="vi">
+  <h1>Chính sách quyền riêng tư của Bokko: Pose Camera</h1>
+  <p class="sub">Solutio Lab</p>
+  <p class="updated">Có hiệu lực từ: 12/12/2026</p>
+
+  <p>Chính sách này áp dụng cho Bokko: Pose Camera trên Android. Bokko không có tài khoản, không bắt
+  đăng nhập.</p>
+
+  <h2>Tóm tắt</h2>
+  <ul>
+    <li>Hình từ camera được phân tích ngay trên máy của bạn. App không lưu và không gửi đi đâu.</li>
+    <li>Ảnh của bạn nằm trên máy, trừ khi chính bạn lưu hoặc chia sẻ.</li>
+    <li>Ảnh bạn chọn để soi hoặc để lấy dáng chỉ được xử lý trên máy. Chúng tôi không nhận được ảnh đó.</li>
+    <li>App chỉ gửi số đếm ẩn danh sau khi bạn đồng ý, và bạn đổi ý được trong Cài đặt. Số đếm không có ảnh, khuôn mặt hay vị trí.</li>
+    <li>ML Kit của Google chạy trên máy có gửi cho Google số đo kỹ thuật về việc nó chạy (không có ảnh). App không tắt được phần này.</li>
+    <li>Việc mua đi qua Google Play và RevenueCat.</li>
+    <li>Không quảng cáo, không theo dõi bạn qua các app khác, không bán dữ liệu.</li>
+  </ul>
+
+  <h2>Những gì ở lại trên máy bạn</h2>
+  <p><strong>Camera.</strong> App đọc hình camera đang chạy để tìm vị trí cơ thể (và khuôn mặt khi
+  chụp tự sướng) rồi chỉ dáng cho bạn. Việc này chạy trên máy bằng ML Kit của Google. Hình không được
+  lưu và không được gửi đi. Điều khoản của ML Kit ghi việc xử lý "fully happens on-device" và ML Kit
+  không gửi ảnh hay kết quả tới máy chủ của Google. Với chụp tự sướng, app đọc góc nghiêng của đầu,
+  vị trí hai mắt và mắt đang mở hay nhắm. App không nhận ra hay xác định bạn là ai.</p>
+  <p><strong>Ảnh bạn chụp.</strong> Ảnh chụp được giữ trong vùng lưu trữ riêng của app trên máy, và
+  chỉ được đưa vào thư viện ảnh khi bạn bấm lưu. App chỉ có quyền thêm ảnh vào thư viện, không duyệt
+  được các ảnh khác của bạn.</p>
+  <p><strong>Ảnh bạn chọn.</strong> Khi bạn chọn một ảnh để soi hoặc để làm dáng riêng, bộ chọn ảnh
+  của Android chỉ đưa cho app đúng tấm đó. App làm việc trên một bản sao nằm trong vùng lưu trữ riêng
+  của app. Với dáng riêng, app giữ bản sao đó cùng đường viền tìm được cho tới khi bạn xoá dáng. Bạn
+  cũng có thể dán ảnh từ bộ nhớ tạm: app chỉ đọc bộ nhớ tạm đúng lúc bạn bấm nút dán.</p>
+  <p><strong>App nhớ gì.</strong> Cài đặt, dáng yêu thích, các dáng bạn tự lấy và số ảnh đã lưu được
+  giữ trên máy. Những thứ này không nằm trong bản sao lưu đám mây của Android: gỡ app hoặc dựng máy
+  mới từ bản sao lưu thì yêu thích và dáng bạn tự lấy không quay lại.</p>
+  <p><strong>Chia sẻ.</strong> Khi bạn chia sẻ ảnh, bảng chia sẻ của Android mở ra và bạn chọn nơi
+  gửi. Chúng tôi không thấy ảnh đó.</p>
+  <p><strong>Quyền.</strong> Quyền duy nhất app xin là camera. App không xin vị trí, micro, danh bạ,
+  thông báo hay quyền đọc thư viện ảnh. Trên Android 10 trở xuống, lúc lưu ảnh có thể hiện hộp xin
+  quyền ghi bộ nhớ.</p>
+  <p><strong>Giọng đọc.</strong> Lời nhắc bằng giọng nói do bộ đọc chữ có sẵn trên máy bạn tạo ra.
+  App không gửi chữ nào tới máy chủ cho việc này.</p>
+
+  <h2>Số đếm ẩn danh (chỉ khi bạn đồng ý)</h2>
+  <p>Số đếm ở trạng thái tắt cho tới khi bạn đồng ý. Bạn đồng ý bằng cách bật "Gửi số đếm ẩn danh"
+  trong Cài đặt. Trước lúc đó app không liên lạc với PostHog chút nào, và lựa chọn của bạn cũng không
+  được gửi đi.</p>
+  <p><strong>Số đếm nói gì.</strong> Những mã ngắn và con số về việc xảy ra trong app, ví dụ: app mở
+  lần đầu; quyền camera được cho hay bị từ chối; bạn chọn loại chỗ đứng nào và dáng nào trong thư
+  viện (dáng bạn tự lấy chỉ được đếm, không có tên); đã chụp một ảnh, chụp bằng cách nào (tự bấm, bấm
+  tay, hẹn giờ), độ khớp theo bậc một phần mười; đã lưu bao nhiêu ảnh; đã làm hoặc chia sẻ một bộ ảnh;
+  một lần soi ảnh xong và có bao nhiêu ghi chú, kèm loại từng ghi chú; màn mua đã hiện, gói nào được
+  bấm, mua, huỷ hoặc lỗi, và đã thử khôi phục mua. Khi cửa hàng hoặc dịch vụ mua hàng trả về lỗi (ví
+  dụ không tải được các gói, thanh toán bị từ chối, khôi phục lỗi), số đếm đó còn mang mã lỗi, tên
+  ngắn của lỗi và câu kỹ thuật ngắn mà cửa hàng gửi, cắt còn 160 ký tự, đã bỏ chữ giống địa chỉ thư.
+  Câu đó do Google Play hoặc RevenueCat viết, không nói gì về bạn.</p>
+  <p><strong>Số đếm không bao giờ có.</strong> Ảnh, khuôn mặt, toạ độ dáng, tên tệp, tên bạn đặt cho
+  dáng, chữ bạn gõ, hay vị trí của bạn.</p>
+  <p><strong>Thứ tự động đi kèm mỗi số đếm</strong> (do phần mềm PostHog thêm): một mã ngẫu nhiên tạo
+  ra lúc bạn đồng ý, tên gói, phiên bản và bản dựng của app, hãng và kiểu máy, phiên bản Android, app
+  có chạy trên máy ảo không, cài đặt ngôn ngữ và múi giờ, kích thước màn hình, tên và phiên bản phần
+  mềm, mã của lượt dùng hiện tại, và những cài đặt thử nghiệm từ xa đang áp dụng cho bạn. Địa chỉ IP
+  của bạn tới PostHog trong mỗi yêu cầu, và PostHog dùng nó để suy ra quốc gia.</p>
+  <p><strong>App hỏi PostHog gì.</strong> Khi bạn đồng ý, app cũng hỏi PostHog các cài đặt từ xa (ví
+  dụ màn mua hoạt động thế nào) và gửi cùng mã ngẫu nhiên đó.</p>
+  <p><strong>Ai xử lý và ở đâu.</strong> PostHog Inc. xử lý số đếm giúp chúng tôi, máy chủ đặt ở
+  Frankfurt, Đức (eu.i.posthog.com). PostHog Inc. là công ty Mỹ; nhân viên của họ có thể truy cập dữ
+  liệu từ ngoài Liên minh châu Âu, ví dụ khi xử lý một yêu cầu hỗ trợ. Chúng tôi yêu cầu PostHog không
+  lập hồ sơ cá nhân, và không dùng ghi màn hình, bắt màn hình hay thao tác chạm tự động, hay bắt lỗi
+  sập app. Chúng tôi không bán số đếm, không dùng cho quảng cáo, không ghép với dữ liệu khác.</p>
+  <p><strong>Mã ngẫu nhiên.</strong> Nó không phải tên, email, mã quảng cáo hay số điện thoại của
+  bạn. Chúng tôi không biết bạn là ai từ mã này. Cài đặt hiện nó ở dòng "Mã ẩn danh của bạn" để bạn
+  dùng khi gửi yêu cầu; dòng này chỉ hiện khi app đã giữ một mã, tức là sau khi bạn đồng ý. App giữ
+  một bản chép của mã để bạn vẫn lấy được sau khi tắt số đếm. App không bao giờ tự gắn mã vào thư hỗ
+  trợ.</p>
+  <p><strong>Đổi ý.</strong> Tắt "Gửi số đếm ẩn danh" trong Cài đặt. Từ lúc đó app không gửi thêm gì:
+  số đếm đã ghi trước lúc bạn tắt có thể vẫn được gửi một lần, còn số đếm ghi sau đó thì không bao giờ
+  được gửi. Số đếm đã gửi nằm ở PostHog trong 12 tháng, trừ khi bạn yêu cầu xoá (xem phần "Quyền chọn
+  của bạn").</p>
+
+  <h2>Việc mua</h2>
+  <p>Việc trả tiền do Google Play xử lý. Chúng tôi không thấy thẻ hay thông tin thanh toán của bạn. Để
+  mở khoá thứ bạn đã mua và giữ lại sau khi cài lại app, app dùng RevenueCat xử lý dữ liệu mua hàng
+  giúp chúng tôi. RevenueCat nhận một mã người dùng ngẫu nhiên, lịch sử mua và đăng ký của bạn (gói,
+  ngày, trạng thái), cửa hàng bạn dùng, phiên bản app và Android, phiên bản phần mềm của họ, quốc gia
+  họ suy ra từ địa chỉ IP, và các lần đầu và lần cuối họ thấy app. Máy chủ của họ ở Hoa Kỳ. Phần này
+  cần có thì việc mua mới chạy, nên không phụ thuộc công tắc số đếm. Nó không được dùng cho quảng
+  cáo. Xem <a href="https://www.revenuecat.com/privacy">chính sách của RevenueCat</a>.</p>
+
+  <h2>ML Kit của Google và Google Play services</h2>
+  <p>Mô hình nhận dáng người và nhận mặt nằm sẵn trong app. Mô hình đoán chỗ đứng và mô hình tách
+  đường viền người do Google Play services tải về lần đầu cần dùng, nên lần đó cần có mạng. Ảnh của
+  bạn không nằm trong lượt tải đó.</p>
+  <p>ML Kit cũng gửi cho Google thông tin kỹ thuật: hãng, kiểu máy và phiên bản Android, tên gói và
+  phiên bản app, mã định danh theo từng lần cài, thời gian xử lý và mã lỗi. Google nói đây là dữ liệu
+  "used for diagnostics and usage analytics", được mã hoá khi truyền, và không chuyển cho bên thứ ba.
+  Việc báo cáo này nằm trong chính ML Kit; app không có công tắc để tắt, nên nó không phụ thuộc lựa
+  chọn về số đếm. Xem <a href="https://policies.google.com/privacy">chính sách của Google</a>.</p>
+
+  <h2>Quyền chọn của bạn</h2>
+  <ul>
+    <li><strong>Rút lại đồng ý</strong> về số đếm bất cứ lúc nào trong Cài đặt.</li>
+    <li><strong>Yêu cầu xoá số đếm</strong> chúng tôi đang giữ: viết tới
+    <a href="mailto:nhat@nhattranbuilds.com">nhat@nhattranbuilds.com</a> kèm mã ẩn danh của bạn. Vì mã
+    là ngẫu nhiên và chúng tôi không biết bạn là ai, chúng tôi chỉ tìm được số đếm của bạn qua mã đó.
+    Bạn thấy mã trong Cài đặt, ở dòng "Mã ẩn danh của bạn", và chạm vào dòng đó để chép.</li>
+    <li><strong>Yêu cầu xoá hồ sơ mua hàng:</strong> viết tới cùng địa chỉ và cho biết cách tìm giao
+    dịch của bạn. Chúng tôi xoá được khách hàng đó trong RevenueCat, việc này xoá dữ liệu của họ về
+    khách đó.</li>
+    <li><strong>Mã ngẫu nhiên mới:</strong> xoá dữ liệu của app trong cài đặt ứng dụng của Android; lần
+    đồng ý sau app dùng mã mới. Gỡ app thì mã này và mọi thứ app đã lưu đều bị xoá. App không tham gia
+    sao lưu lên đám mây của Android, nên không thứ nào được chép lên Google Drive. Nếu bạn chuyển sang
+    máy mới bằng cách chép thẳng từ máy cũ, một số máy mang cả dữ liệu của app sang, gồm mã này và câu
+    trả lời của bạn.</li>
+    <li>Tuỳ nơi bạn sống (ví dụ Liên minh châu Âu, Anh, Việt Nam), bạn còn có quyền truy cập, sửa, xoá
+    dữ liệu và khiếu nại với cơ quan bảo vệ dữ liệu. Viết tới địa chỉ ở trên.</li>
+  </ul>
+
+  <h2>Cơ sở pháp lý và việc chuyển dữ liệu ra nước ngoài</h2>
+  <p>Số đếm được thu dựa trên sự đồng ý của bạn, và bạn rút lại được. Xử lý dữ liệu mua hàng cần có để
+  cung cấp thứ bạn đã mua. RevenueCat lưu dữ liệu ở Hoa Kỳ. PostHog lưu số đếm ở Frankfurt, Đức, nhưng
+  PostHog Inc. là công ty Mỹ và nhân viên của họ có thể truy cập dữ liệu từ ngoài Liên minh châu
+  Âu.</p>
+
+  <h2>Giữ dữ liệu bao lâu</h2>
+  <p>Số đếm: 12 tháng ở PostHog; PostHog xoá số đếm hết hạn theo từng lô nên việc xoá có thể trễ một
+  chút. Thư gửi tới email hỗ trợ: tối đa 24 tháng; thư xin xoá số đếm được xoá 30 ngày sau khi chúng
+  tôi làm xong. Hồ sơ mua hàng: tới khi chúng tôi xoá khách hàng trong RevenueCat theo yêu cầu của bạn,
+  hoặc trong thời gian điều khoản của RevenueCat đòi. Dữ liệu trên máy: tới khi bạn xoá, xoá dữ liệu
+  app hoặc gỡ app.</p>
+
+  <h2>Trẻ em</h2>
+  <p>App không dành cho người dưới 16 tuổi. Chúng tôi không cố ý thu dữ liệu của họ.</p>
+
+  <h2>An toàn</h2>
+  <p>Số đếm, dữ liệu mua hàng và báo cáo của ML Kit đi qua kết nối mã hoá (HTTPS).</p>
+
+  <h2>Khi chính sách đổi</h2>
+  <p>Nếu chính sách đổi ở điểm quan trọng, chúng tôi cập nhật ngày ở trên và báo trong app. Nếu bắt
+  đầu thu thêm thứ gì mới, chúng tôi hỏi lại bạn.</p>
+
+  <h2>Liên hệ</h2>
+  <p>Solutio Lab · <a href="mailto:nhat@nhattranbuilds.com">nhat@nhattranbuilds.com</a></p>
+  </section>
+
+  <hr>
+  <footer>
+    <p><a href="/bokko/">Support</a> · <a href="/bokko/terms/">Terms of use</a></p>
+    <p>Solutio Lab</p>
+  </footer>
+</main>
+</body>
+</html>
